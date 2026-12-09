@@ -1,0 +1,113 @@
+body {
+  font-family: "Noto Sans", sans-serif;
+}
+
+.publication-title,
+.publication-authors,
+.story-figure h2 {
+  font-family: "Google Sans", sans-serif;
+}
+
+.publication-venue { color: #555; font-weight: 700; }
+.author-block { display: inline-block; }
+.publication-authors a:hover { text-decoration: underline; }
+
+.author-affiliations {
+  margin: 0.75rem auto 1rem;
+  line-height: 1.7;
+}
+
+.link-block a { margin: 0.3rem; }
+
+.figure-story {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.story-figure {
+  margin: 0;
+  padding: clamp(1.75rem, 4vw, 3rem) 0;
+  border-top: 1px solid #ddd;
+}
+
+.story-figure figcaption {
+  max-width: 44rem;
+  margin: 0 auto 1.5rem;
+  color: #363636;
+  line-height: 1.65;
+}
+
+.story-figure figcaption p + p { margin-top: 0.85rem; }
+
+.figure-number {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #5b6470;
+}
+
+.story-figure h2 {
+  margin: 0.25rem 0 0.55rem;
+  color: #24272b;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.story-figure ol {
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+
+.story-figure li + li { margin-top: 0.35rem; }
+
+.zoom-button {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.compact-figure .zoom-button { max-width: 34rem; }
+.zoom-button img { display: block; width: 100%; height: auto; }
+
+.zoom-button:focus-visible,
+.close-lightbox:focus-visible {
+  outline: 3px solid #2761ad;
+  outline-offset: 3px;
+}
+
+#lightbox {
+  max-width: 96vw;
+  max-height: 96vh;
+  margin: auto;
+  padding: 2.5rem 0.5rem 0.5rem;
+  border: none;
+  background: white;
+}
+
+#lightbox::backdrop { background: rgba(0, 0, 0, 0.8); }
+
+#lightbox img {
+  display: block;
+  max-width: 92vw;
+  max-height: calc(92vh - 2.5rem);
+  width: auto;
+  height: auto;
+}
+
+.close-lightbox {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  background: white;
+  color: #24272b;
+  font-size: 1.6rem;
+  cursor: pointer;
+}

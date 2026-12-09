@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="What is intrinsic motivation for? Our study integrates 24 objectives spanning curiosity, entropy, and competency into a common DreamerV3 framework.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building World Models from Intrinsic Motivation</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neuroagents-lab.github.io/ssrl-agent/">
+  <meta property="og:title" content="Building World Models from Intrinsic Motivation">
+  <meta property="og:description" content="What is intrinsic motivation for? Our study integrates 24 objectives spanning curiosity, entropy, and competency into a common DreamerV3 framework.">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Building World Models from Intrinsic Motivation">
+  <meta name="twitter:description" content="What is intrinsic motivation for? Our study integrates 24 objectives spanning curiosity, entropy, and competency into a common DreamerV3 framework.">
+
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://neuroagents-lab.github.io/ssrl-agent/">
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="has-text-centered">
+          <h1 class="title is-2 publication-title">Building World Models from Intrinsic Motivation</h1>
+          <p class="subtitle is-5 publication-venue">Preprint. Under review.</p>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><a href="https://scholar.google.com/citations?user=_2mC_l4AAAAJ&amp;hl=en">Reece
+                Keller</a><sup>1,2</sup></span><span class="author-block">,</span>
+            <span class="author-block"><a href="https://d3tk.github.io">Declan Kutscher</a><sup>4,3</sup></span><span
+              class="author-block">,</span>
+            <span class="author-block"><a href="https://xaqlab.com/">Xaq Pitkow</a><sup>1,3</sup></span><span
+              class="author-block">,</span>
+            <span class="author-block"><a href="https://anayebi.github.io/">Aran Nayebi</a><sup>1,3</sup></span>
+          </div>
+          <div class="author-affiliations">
+            <p><sup>1</sup>Neuroscience Institute, Carnegie Mellon University</p>
+            <p><sup>2</sup>Robotics Institute, Carnegie Mellon University</p>
+            <p><sup>3</sup>Machine Learning Department, Carnegie Mellon University</p>
+            <p><sup>4</sup>Department of Computer Science, University of Maryland, College Park</p>
+          </div>
+
+          <div class="publication-links">
+            <span class="link-block">
+              <a href="https://arxiv.org/pdf/2611.13113"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></span>
+                <span>arXiv PDF</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="https://github.com/neuroagents-lab/ssrl-agent"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fab fa-github"></i></span>
+                <span>Code</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="#citation" class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-quote-right"></i></span>
+                <span>Cite</span>
+              </a>
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="figure-story">
+    <figure class="story-figure" id="figure-1">
+      <figcaption>
+        <span class="figure-number">Figure 1</span>
+        <h2>What is intrinsic motivation for?</h2>
+        <p>Many of the most important human and animal behaviors aren’t driven by immediate extrinsic
+          goals. Exploration, play, and creativity are all intrinsically motivated and task-independent.
+          We hypothesize that intrinsic motivation allows animals to collect useful experience for
+          developing their world models, which are an essential substrate of adaptation and
+          generalization.</p>
+        <p>To put this hypothesis to the test, we integrate 24 intrinsic objectives spanning curiosity,
+          entropy, and competency into a common Dreamer framework. Curiosity cares about prediction
+          error, entropy about state coverage, and competency about policy discriminability. We evaluate
+          the world models through zero-shot, few-shot, and multi-task control in locomotion,
+          manipulation, and open-ended gaming environments.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 1">
+        <img src="static/figures/taxonomy.png" width="1775" height="898"
+          alt="Three families of intrinsic motivation. Our comparison spans curiosity (blue), entropy (orange), and competency (pink). Leaves illustrate representative objectives and estimator families. Insets illustrate prediction error, state novelty, and skill discriminability.">
+      </button>
+    </figure>
+
+    <figure class="story-figure" id="figure-2">
+      <figcaption>
+        <span class="figure-number">Figure 2</span>
+        <h2>Intrinsically motivated Dreamer agents</h2>
+        <p>Exploration experience trains a shared recurrent world model. DreamerV3’s modular structure
+          allows us to test alternative representation learning strategies to reconstruction, such as
+          redundancy reduction and latent prediction.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 2">
+        <img src="static/figures/overview.png" width="1997" height="773" loading="lazy"
+          alt="Exploration experience trains a shared recurrent world model using reconstruction (DreamerV3), next-embedding prediction (NE-Dreamer), or current-embedding redundancy reduction (R2-Dreamer). Separate task heads use predicted task rewards for evaluation.">
+      </button>
+    </figure>
+
+    <figure class="story-figure" id="figure-4">
+      <figcaption>
+        <span class="figure-number">Figure 4</span>
+        <h2>Walker zero-shot transfer</h2>
+        <p>Our main continuous control task is DMC Walker, a planar biped that learns to stand, walk, or
+          run from either proprioceptive or visual feedback. We use Stand as the source environment,
+          then evaluate the shared model on all three rewards by training task-specific heads in
+          imagination. Across both observation modalities, curiosity-driven intrinsic motivation is the
+          strongest family of algorithms for zero-shot control and transfer. R2-Dreamer can support
+          strong transfer from proprioception, while DreamerV3 pairs particularly well with curiosity
+          and entropy under vision.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 4">
+        <img src="static/figures/walker_transfer.png" width="1980" height="1044" loading="lazy"
+          alt="Performance on Stand, Walk, and Run after 1M pretraining steps in the Stand environment from (a) proprioception and (b) vision. (c) Each method/backend pair’s gain averaged over Walk and Run.">
+      </button>
+    </figure>
+
+    <figure class="story-figure" id="figure-3">
+      <figcaption>
+        <span class="figure-number">Figure 3b, d</span>
+        <h2>Open-ended exploration</h2>
+        <p>We use Craftax Classic, the JAX reimplementation of Crafter, as a complementary test of
+          open-ended exploration from vision. Its discrete actions express abstract operations such as
+          gathering and crafting. Again, curiosity paired with observation reconstruction (blue dots)
+          outperforms other intrinsic motivation families and representation backends on zero-shot
+          control.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 3, panels b and d">
+        <img src="static/figures/craftax_zero_shot.png" width="1979" height="688" loading="lazy"
+          alt="(b) Craftax vision after 5M steps across three backbones. (d) Craftax family medians and interquartile ranges across methods. Dashed lines denote Random Control.">
+      </button>
+    </figure>
+
+    <figure class="story-figure" id="figure-5">
+      <figcaption>
+        <span class="figure-number">Figure 5</span>
+        <h2>Few-shot adaptation</h2>
+        <p>What happens when we allow the world models pretrained from intrinsic motivation to observe
+          and adapt to the downstream task? We then unfreeze the model and collect task-directed
+          experience (200K steps for Walker Stand-to-Run and 500K for Craftax). In Walker, a competency
+          (DIAYN) and entropy (Proto-RL) method take the spotlight in the vision experiment.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 5">
+        <img src="static/figures/adaptation.png" width="1945" height="800" loading="lazy"
+          alt="Adaptation gain and sample efficiency. Points to the right of zero achieve higher return than training from scratch at the same task-step budget. Points above 1× require fewer task interactions to reach a matched return.">
+      </button>
+    </figure>
+
+    <figure class="story-figure compact-figure" id="figure-6">
+      <figcaption>
+        <span class="figure-number">Figure 6</span>
+        <h2>Finetuning sample complexity on Craftax</h2>
+        <p>Never Give Up (NGU), an intrinsic motivation that tracks episodic novelty and combines it
+          multiplicatively with lifelong novelty, is the single most performant algorithm for few-shot
+          adaptation in Craftax. Craftax pretraining uses 5M environment steps. Finetuning NGU’s world
+          model using 500k environment steps achieves a return equivalent to 3.1M steps from the
+          task-supervised agent.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 6">
+        <img src="static/figures/craftax_steps.png" width="1503" height="1134" loading="lazy"
+          alt="Horizontal lines locate DreamerV3 returns after 500K adaptation steps. Finetuning from NGU’s world model is equivalent to training from scratch for 3.1M steps.">
+      </button>
+    </figure>
+
+    <figure class="story-figure compact-figure" id="figure-8">
+      <figcaption>
+        <span class="figure-number">Figure 8</span>
+        <h2>More imagination or more experience?</h2>
+        <p>On Walker Vision, increasing the number of offline updates using imagined rollouts from 5K to
+          500K improves both zero-shot and few-shot performance. In Craftax Vision, training in
+          imagination improves zero-shot performance up to 50K steps, but worsens adaptation
+          performance. At 500K steps, it significantly worsens both zero-shot and adaptation
+          performance.</p>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 8">
+        <img src="static/figures/imagination_budget.png" width="1202" height="922" loading="lazy"
+          alt="Imagination pretraining and adaptation. Mean gains across top-seven intrinsic motivations. 5K/50K/500K denote offline updates of task heads in imagination.">
+      </button>
+    </figure>
+
+    <figure class="story-figure compact-figure" id="figure-7">
+      <figcaption>
+        <span class="figure-number">Figure 7</span>
+        <h2>Our results have three practical takeaways</h2>
+        <ol>
+          <li>Curiosity-driven intrinsic motivation is the most promising algorithm family for
+            pretraining world models.</li>
+          <li>Reconstruction is particularly effective for visual zero-shot control, while
+            reconstruction-free models support strong proprioceptive transfer and few-shot
+            adaptation.</li>
+          <li>We suspect world models need strong (multi-timescale) memory systems and highly structured
+            representations to succeed in abstract, cognitive environments.</li>
+        </ol>
+      </figcaption>
+      <button class="zoom-button" type="button" aria-label="Enlarge Figure 7">
+        <img src="static/figures/family_radar.png" width="1449" height="1143" loading="lazy"
+          alt="Selected family profiles. Top-four intrinsic motivations using each family’s highest-mean backend across six settings, scaled.">
+      </button>
+    </figure>
+  </main>
+
+  <section class="section" id="citation">
+    <div class="container is-max-desktop content">
+      <div class="level is-mobile">
+        <div class="level-left">
+          <h2 class="title">BibTeX</h2>
+        </div>
+        <div class="level-right">
+          <button id="copy-bibtex" class="button is-small is-rounded" type="button">Copy</button>
+        </div>
+      </div>
+      <pre><code id="bibtex">@misc{keller2026worldmodels,
+  title  = {Building World Models from Intrinsic Motivation},
+  author = {Keller, Reece and Kutscher, Declan and Pitkow, Xaq and Nayebi, Aran},
+  year          = {2026},
+  eprint        = {2611.13113},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/pdf/2611.13113}
+}</code></pre>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <p>This page was built using the <a
+            href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic
+            Project Page Template</a>. It is licensed under a <a rel="license"
+            href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0
+            International License</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Enlarged figure">
+    <button type="button" class="close-lightbox" aria-label="Close enlarged figure">×</button>
+    <img alt="">
+  </dialog>
+
+  <script src="static/js/index.js"></script>
+</body>
+
+</html>
